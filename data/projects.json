@@ -527,7 +527,8 @@
       "summary": {
         "fr": "Application de lecture avec une interface web TypeScript/Vite.",
         "en": "Reading application with a TypeScript/Vite web interface."
-      }
+      },
+      "demo": "https://echo-lecture.vercel.app/"
     }
   ]
 }
