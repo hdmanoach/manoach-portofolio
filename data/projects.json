@@ -413,7 +413,8 @@
       "summary": {
         "fr": "API REST FastAPI pour gérer des recettes.",
         "en": "REST API built with FastAPI to manage recipes."
-      }
+      },
+      "demo": "https://recette-api-l2r6.onrender.com/docs"
     },
     {
       "id": "recette-frontend",
