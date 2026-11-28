@@ -97,6 +97,42 @@
       }
     },
     {
+      "id": "manipulation-de-donnee-avec-r",
+      "name": "manipulation-de-donnee-avec-R",
+      "url": "https://github.com/hdmanoach/manipulation-de-donnee-avec-R",
+      "private": false,
+      "domain": "data-ia",
+      "tags": [
+        "csv",
+        "data-analysis",
+        "data-visualization",
+        "dplyr",
+        "ggplot2"
+      ],
+      "summary": {
+        "fr": "Analyse de la popularité des langages de programmation et des technologies sur Stack Overflow à partir de données annuelles. Ce projet utilise R, dplyr, readr et ggplot2 pour étudier l’évolution du langage R et comparer les tags les plus populaires entre 2008 et 2020.",
+        "en": "Analyse de la popularité des langages de programmation et des technologies sur Stack Overflow à partir de données annuelles. Ce projet utilise R, dplyr, readr et ggplot2 pour étudier l’évolution du langage R et comparer les tags les plus populaires entre 2008 et 2020."
+      }
+    },
+    {
+      "id": "visualiser-l-histoire-des-laur-ats-du-prix-nobel",
+      "name": "Visualiser-l-histoire-des-laur-ats-du-prix-Nobel",
+      "url": "https://github.com/hdmanoach/Visualiser-l-histoire-des-laur-ats-du-prix-Nobel",
+      "private": false,
+      "domain": "data-ia",
+      "tags": [
+        "csv",
+        "data-analysis",
+        "data-visualization",
+        "dplyr",
+        "exploratory-data-analysis"
+      ],
+      "summary": {
+        "fr": "Exploration et visualisation des données historiques des lauréats du prix Nobel avec R, Jupyter Notebook et ggplot2.",
+        "en": "Exploration et visualisation des données historiques des lauréats du prix Nobel avec R, Jupyter Notebook et ggplot2."
+      }
+    },
+    {
       "id": "nexora-systems",
       "name": "nexora-systems",
       "url": "https://github.com/hdmanoach/nexora-systems",
@@ -441,7 +477,8 @@
       "summary": {
         "fr": "Application éducative pour organiser la préparation et la gestion des examens.",
         "en": "Educational application to organise exam preparation and management."
-      }
+      },
+      "demo": "https://examenbenin.vercel.app/"
     },
     {
       "id": "convertisseur-devises",
