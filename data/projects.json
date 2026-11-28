@@ -496,7 +496,8 @@
       "summary": {
         "fr": "Convertisseur de devises en temps réel qui estime aussi les frais de transaction.",
         "en": "Real-time currency converter that also estimates transaction fees."
-      }
+      },
+      "demo": "https://convertisseur-devises-six.vercel.app/"
     },
     {
       "id": "generateur-citations",
