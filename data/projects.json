@@ -62,7 +62,8 @@
       "summary": {
         "fr": "Recommande des films ou séries à partir de préférences et de données TMDB, avec Gemini.",
         "en": "Recommends movies or series from preferences and TMDB data, powered by Gemini."
-      }
+      },
+      "demo": "https://generateur-films.vercel.app/"
     },
     {
       "id": "web-scraper-to-get-news-article-content",
