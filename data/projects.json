@@ -429,7 +429,8 @@
       "summary": {
         "fr": "Interface Next.js et TypeScript pour l'API de recettes.",
         "en": "Next.js and TypeScript interface for the recipe API."
-      }
+      },
+      "demo": "https://recette-frontend-five.vercel.app/"
     },
     {
       "id": "gestion_client",
