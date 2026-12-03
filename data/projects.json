@@ -62,7 +62,8 @@
       "summary": {
         "fr": "Recommande des films ou séries à partir de préférences et de données TMDB, avec Gemini.",
         "en": "Recommends movies or series from preferences and TMDB data, powered by Gemini."
-      }
+      },
+      "demo": "https://generateur-films.vercel.app/"
     },
     {
       "id": "web-scraper-to-get-news-article-content",
@@ -94,6 +95,42 @@
       "summary": {
         "fr": "Projet de résumé de cours automatique.",
         "en": "Automatic course summarisation project."
+      }
+    },
+    {
+      "id": "manipulation-de-donnee-avec-r",
+      "name": "manipulation-de-donnee-avec-R",
+      "url": "https://github.com/hdmanoach/manipulation-de-donnee-avec-R",
+      "private": false,
+      "domain": "data-ia",
+      "tags": [
+        "csv",
+        "data-analysis",
+        "data-visualization",
+        "dplyr",
+        "ggplot2"
+      ],
+      "summary": {
+        "fr": "Analyse de la popularité des langages de programmation et des technologies sur Stack Overflow à partir de données annuelles. Ce projet utilise R, dplyr, readr et ggplot2 pour étudier l’évolution du langage R et comparer les tags les plus populaires entre 2008 et 2020.",
+        "en": "Analyse de la popularité des langages de programmation et des technologies sur Stack Overflow à partir de données annuelles. Ce projet utilise R, dplyr, readr et ggplot2 pour étudier l’évolution du langage R et comparer les tags les plus populaires entre 2008 et 2020."
+      }
+    },
+    {
+      "id": "visualiser-l-histoire-des-laur-ats-du-prix-nobel",
+      "name": "Visualiser-l-histoire-des-laur-ats-du-prix-Nobel",
+      "url": "https://github.com/hdmanoach/Visualiser-l-histoire-des-laur-ats-du-prix-Nobel",
+      "private": false,
+      "domain": "data-ia",
+      "tags": [
+        "csv",
+        "data-analysis",
+        "data-visualization",
+        "dplyr",
+        "exploratory-data-analysis"
+      ],
+      "summary": {
+        "fr": "Exploration et visualisation des données historiques des lauréats du prix Nobel avec R, Jupyter Notebook et ggplot2.",
+        "en": "Exploration et visualisation des données historiques des lauréats du prix Nobel avec R, Jupyter Notebook et ggplot2."
       }
     },
     {
@@ -377,7 +414,8 @@
       "summary": {
         "fr": "API REST FastAPI pour gérer des recettes.",
         "en": "REST API built with FastAPI to manage recipes."
-      }
+      },
+      "demo": "https://recette-api-l2r6.onrender.com/docs"
     },
     {
       "id": "recette-frontend",
@@ -393,7 +431,8 @@
       "summary": {
         "fr": "Interface Next.js et TypeScript pour l'API de recettes.",
         "en": "Next.js and TypeScript interface for the recipe API."
-      }
+      },
+      "demo": "https://recette-frontend-five.vercel.app/"
     },
     {
       "id": "gestion_client",
@@ -441,7 +480,8 @@
       "summary": {
         "fr": "Application éducative pour organiser la préparation et la gestion des examens.",
         "en": "Educational application to organise exam preparation and management."
-      }
+      },
+      "demo": "https://examenbenin.vercel.app/"
     },
     {
       "id": "convertisseur-devises",
@@ -457,7 +497,8 @@
       "summary": {
         "fr": "Convertisseur de devises en temps réel qui estime aussi les frais de transaction.",
         "en": "Real-time currency converter that also estimates transaction fees."
-      }
+      },
+      "demo": "https://convertisseur-devises-six.vercel.app/"
     },
     {
       "id": "generateur-citations",
@@ -488,7 +529,8 @@
       "summary": {
         "fr": "Application de lecture avec une interface web TypeScript/Vite.",
         "en": "Reading application with a TypeScript/Vite web interface."
-      }
+      },
+      "demo": "https://echo-lecture.vercel.app/"
     }
   ]
 }
