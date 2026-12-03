@@ -2,6 +2,8 @@
 import json
 import os
 import smtplib
+import sys
+from urllib.error import HTTPError
 import urllib.request
 from email.mime.text import MIMEText
 from pathlib import Path
@@ -35,7 +37,17 @@ CURATE_URL = (
 
 
 def gh_list_repos():
-    token = os.environ.get("NOTIFY_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    notify_token = os.environ.get("NOTIFY_TOKEN")
+    github_token = os.environ.get("GITHUB_TOKEN")
+    tokens = []
+    if notify_token:
+        tokens.append(("NOTIFY_TOKEN", notify_token))
+    if github_token and github_token != notify_token:
+        tokens.append(("GITHUB_TOKEN", github_token))
+    if not tokens:
+        tokens.append(("unauthenticated request", None))
+
+    token_index = 0
     repos = []
     page = 1
     while page <= 6:
@@ -47,10 +59,37 @@ def gh_list_repos():
                 "User-Agent": "portfolio-notifier",
             },
         )
+        token_name, token = tokens[token_index]
         if token:
             request.add_header("Authorization", f"Bearer {token}")
-        with urllib.request.urlopen(request, timeout=30) as response:
-            batch = json.load(response)
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                batch = json.load(response)
+        except HTTPError as error:
+            if error.code != 401:
+                raise
+            if token_index + 1 < len(tokens):
+                print(
+                    f"GitHub rejected {token_name}; retrying with "
+                    f"{tokens[token_index + 1][0]}. Private repositories may "
+                    "not be included; update the NOTIFY_TOKEN secret.",
+                    file=sys.stderr,
+                )
+                token_index += 1
+                continue
+            if token_name == "NOTIFY_TOKEN":
+                message = (
+                    "GitHub rejected NOTIFY_TOKEN. Check or remove the "
+                    "NOTIFY_TOKEN secret in the repository Actions settings."
+                )
+            elif token_name == "GITHUB_TOKEN":
+                message = (
+                    "GitHub rejected GITHUB_TOKEN. Check the workflow token "
+                    "configuration and permissions."
+                )
+            else:
+                message = "GitHub rejected an unauthenticated repository request."
+            raise RuntimeError(message) from error
         repos.extend(batch)
         if len(batch) < 100:
             break

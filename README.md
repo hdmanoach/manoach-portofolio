@@ -65,6 +65,9 @@ Secrets à configurer (Settings → Secrets and variables → Actions) :
 | `NOTIFY_TOKEN` | *(optionnel)* PAT pour détecter aussi les dépôts privés |
 
 Sans secrets, l'action logue et réessaie à l'heure suivante.
+Si `NOTIFY_TOKEN` est rejeté, le script réessaie avec le `GITHUB_TOKEN` automatique
+pour continuer à détecter les dépôts publics ; les dépôts privés peuvent alors être omis.
+Mets à jour ou supprime le secret `NOTIFY_TOKEN` pour rétablir leur détection.
 
 ## Déploiement
 

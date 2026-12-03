@@ -202,7 +202,7 @@ permissions:
 
 **Principe de moindre privilège** : ne donne que ce qui est nécessaire. Ton workflow a besoin de `contents: write` car il **committe** la liste des dépôts notifiés.
 
-Si tu as besoin d'accéder aux **dépôts privés** au-delà du dépôt courant, il faut un PAT (ton `NOTIFY_TOKEN`) stocké en secret.
+Si tu as besoin d'accéder aux **dépôts privés** au-delà du dépôt courant, il faut un PAT (ton `NOTIFY_TOKEN`) stocké en secret. Si GitHub le rejette, le script réessaie avec `GITHUB_TOKEN` et affiche un avertissement ; la détection des dépôts publics continue, mais les dépôts privés peuvent être omis. Mets à jour ou supprime le secret `NOTIFY_TOKEN` dans les paramètres Actions pour corriger cela.
 
 ---
 
