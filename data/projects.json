@@ -652,6 +652,10 @@
       "cyber",
       "data-ia",
       "webdev"
-    ]
+    ],
+    "availability": {
+      "fr": " À la recherche d'un stage de 6 mois en administration système ou DevOps.",
+      "en": "Looking for a 6-month internship in systems administration or DevOps."
+    }
   }
 }
