@@ -2,6 +2,17 @@ import type { Lang } from "./types";
 
 type Bi = Record<Lang, string>;
 
+export const contact = {
+  email: "hdmanoach@gmail.com",
+  whatsappNumber: "2290153302489",
+  linkedin: "https://www.linkedin.com/in/hdmanoach",
+  github: "https://github.com/hdmanoach",
+  message: {
+    fr: "Bonjour Manoach, je vous contacte depuis votre portfolio pour échanger au sujet de votre profil et de vos projets.",
+    en: "Hello Manoach, I'm contacting you from your portfolio to discuss your profile and projects."
+  } as Record<Lang, string>
+};
+
 export const aboutParagraphs: Bi[] = [
   {
     fr: "Titulaire d'une licence en réseaux informatiques, mobilité et sécurité, je souhaite mettre mes compétences au service d'un environnement professionnel où je peux participer à l'administration des systèmes, la supervision des infrastructures, la mise en place de services fiables et l'automatisation des tâches opérationnelles.",
@@ -85,6 +96,8 @@ export interface Certification {
   provider: string;
   date: Bi;
   skills: Bi;
+  inPreparation?: boolean;
+  note?: Bi;
 }
 
 export interface CertificationCategory {

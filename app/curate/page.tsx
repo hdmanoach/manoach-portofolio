@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Curator from "@/components/Curator";
 import raw from "@/data/projects.json";
-import type { Project } from "@/lib/types";
+import type { ProjectsData } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Curation — Manoach HOSSOU DODO",
@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false }
 };
 
+const data = raw as ProjectsData;
+
 export default function Page() {
-  return <Curator initialProjects={raw.projects as Project[]} />;
+  return (
+    <Curator initialProjects={data.projects} initialSettings={data.settings ?? {}} />
+  );
 }

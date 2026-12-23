@@ -8,6 +8,8 @@ export const CURATOR_PASSWORD_HASH =
 
 export const DOMAINS: DomainId[] = ["data-ia", "sysadmin", "devops", "cyber", "webdev"];
 
+export const GEMINI_MODEL = "gemini-3.5-flash-lite";
+
 const KEYWORDS: Record<DomainId, string[]> = {
   "data-ia": ["churn", "numpy", "data", "ia", "ai", "ml", "ocr", "scraper", "film", "knn", "sum", "classif"],
   sysadmin: ["linux", "server", "sysadmin", "reseau", "réseau", "vlan", "ospf", "proxmox", "debian", "windows-server", "gestion-utilisateurs", "nexora", "redhat", "keyclo"],
@@ -33,6 +35,10 @@ export function guessDomain(name: string, description?: string | null): DomainId
   return best || "webdev";
 }
 
-export function sortProjects(list: Project[]): Project[] {
-  return [...list].sort((a, b) => DOMAINS.indexOf(a.domain) - DOMAINS.indexOf(b.domain));
+export function sortProjects(list: Project[], order: DomainId[] = DOMAINS): Project[] {
+  const rank = (domain: DomainId) => {
+    const index = order.indexOf(domain);
+    return index === -1 ? order.length : index;
+  };
+  return [...list].sort((a, b) => rank(a.domain) - rank(b.domain));
 }

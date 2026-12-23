@@ -1,11 +1,14 @@
 "use client";
 
 import { BackToTop } from "@/components/BackToTop";
+import { CertCategory } from "@/components/CertCategory";
+import { ContactCard } from "@/components/ContactCard";
 import { DomainPanel } from "@/components/DomainPanel";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import {
   aboutParagraphs,
   certifications,
+  contact,
   education,
   learning,
   skills,
@@ -13,12 +16,20 @@ import {
 } from "@/lib/content";
 import { domains } from "@/lib/i18n";
 import { useLanguage } from "@/lib/language";
-import { projects, projectsByDomain } from "@/lib/projects";
+import {
+  effectiveDomainOrder,
+  projects,
+  projectsByDomain,
+  projectsDisplay,
+  settings
+} from "@/lib/projects";
+import type { Lang } from "@/lib/types";
 import { useScrollReveal } from "@/lib/use-scroll-reveal";
 
-interface CvLink {
+export interface CvLink {
   file: string;
   href: string;
+  label: Record<Lang, string> | null;
 }
 
 function cvLabel(file: string, labels: Record<string, string>): string {
@@ -36,6 +47,10 @@ function cvLabel(file: string, labels: Record<string, string>): string {
 export default function HomePage({ availableCvs }: { availableCvs: CvLink[] }) {
   const { lang, t } = useLanguage();
   useScrollReveal();
+  const availability = settings.availability?.[lang]?.trim() ?? "";
+  const orderedDomains = effectiveDomainOrder()
+    .map((id) => domains.find((domain) => domain.id === id))
+    .filter((domain): domain is (typeof domains)[number] => Boolean(domain));
 
   return (
     <>
@@ -60,13 +75,17 @@ export default function HomePage({ availableCvs }: { availableCvs: CvLink[] }) {
           <div className="container">
             <p className="eyebrow">{t.eyebrow}</p>
             <h1>{t.heroTitle}</h1>
+            {availability && <p className="availability">{availability}</p>}
             <p className="role">
               {lang === "fr"
                 ? "Admin Système • DevOps • Infrastructure • Sécurité"
                 : "Systems Administration • DevOps • Infrastructure • Security"}
             </p>
             <p className="lead">{t.heroLead}</p>
-            <p className="meta">{t.heroMeta(projects.length)}</p>
+            <div className="masthead-actions">
+              <ContactCard />
+              <p className="meta">{t.heroMeta(projects.length)}</p>
+            </div>
           </div>
         </section>
 
@@ -91,7 +110,7 @@ export default function HomePage({ availableCvs }: { availableCvs: CvLink[] }) {
                   <div className="cv-row" data-reveal>
                     {availableCvs.map((cv) => (
                       <a key={cv.file} className="btn-cv" href={cv.href} download>
-                        {cvLabel(cv.file, t.cvLabels)}
+                        {cv.label?.[lang] || cvLabel(cv.file, t.cvLabels)}
                       </a>
                     ))}
                   </div>
@@ -152,11 +171,12 @@ export default function HomePage({ availableCvs }: { availableCvs: CvLink[] }) {
             </div>
 
             <div className="domains" data-reveal-stagger>
-              {domains.map((domain) => (
+              {orderedDomains.map((domain, position) => (
                 <DomainPanel
                   key={domain.id}
-                  domain={domain}
+                  domain={{ ...domain, num: position + 1 }}
                   projects={projectsByDomain(domain.id)}
+                  display={projectsDisplay}
                 />
               ))}
             </div>
@@ -175,35 +195,7 @@ export default function HomePage({ availableCvs }: { availableCvs: CvLink[] }) {
 
             <div className="cert-stack" data-reveal-stagger>
               {certifications.map((category) => (
-                <section
-                  className="fiche cert-category"
-                  key={category.title.fr}
-                  data-reveal
-                >
-                  <header className="cert-cat-head">
-                    <p className="fiche-tab">
-                      {category.emoji} {category.title[lang]}
-                    </p>
-                    <span className="dossier-count">
-                      {String(category.items.length).padStart(2, "0")}
-                    </span>
-                  </header>
-
-                  <ul className="cert-list" data-reveal-stagger>
-                    {category.items.map((item) => (
-                      <li className="cert-item" key={item.name.fr} data-reveal>
-                        <span className="cert-date">{item.date[lang]}</span>
-                        <div className="cert-body">
-                          <div className="cert-title-row">
-                            <strong className="cert-name">{item.name[lang]}</strong>
-                            <span className="cert-provider">{item.provider}</span>
-                          </div>
-                          <p className="cert-skills">{item.skills[lang]}</p>
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
+                <CertCategory key={category.title.fr} category={category} />
               ))}
             </div>
           </div>
@@ -235,18 +227,18 @@ export default function HomePage({ availableCvs }: { availableCvs: CvLink[] }) {
             © 2026 Manoach HOSSOU DODO — {t.footerNote}
           </p>
           <nav className="footer-links" aria-label={t.footerContact}>
+            <a href={contact.linkedin} target="_blank" rel="noopener noreferrer">
+              {t.linkedIn}
+            </a>
+            <a href={contact.github} target="_blank" rel="noopener noreferrer">
+              {t.github}
+            </a>
+            <a href={`mailto:${contact.email}`}>{t.email}</a>
             <a
-              href="https://www.linkedin.com/in/hdmanoach"
+              href={`https://wa.me/${contact.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
             >
-              {t.linkedIn}
-            </a>
-            <a href="https://github.com/hdmanoach" target="_blank" rel="noopener noreferrer">
-              {t.github}
-            </a>
-            <a href="mailto:hdmanoach@gmail.com">{t.email}</a>
-            <a href="https://wa.me/2290153302489" target="_blank" rel="noopener noreferrer">
               {t.whatsapp}
             </a>
           </nav>

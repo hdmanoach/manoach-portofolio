@@ -1,6 +1,311 @@
 {
   "projects": [
     {
+      "id": "nexora-systems",
+      "name": "nexora-systems",
+      "url": "https://github.com/hdmanoach/nexora-systems",
+      "private": false,
+      "domain": "sysadmin",
+      "tags": [
+        "Debian",
+        "Bind9",
+        "Kea",
+        "Nginx",
+        "GLPI"
+      ],
+      "summary": {
+        "fr": "Infrastructure d'entreprise sous Debian 13 (phases 0 à 3 terminées) : DNS Bind9, DHCP Kea, routage/NAT, Nginx, GLPI, autorité de certification interne et HTTPS. Samba AD, supervision Zabbix et sauvegardes : à venir.",
+        "en": "Enterprise infrastructure on Debian 13 (phases 0 to 3 completed): Bind9 DNS, Kea DHCP, routing/NAT, Nginx, GLPI, internal certificate authority and HTTPS. Samba AD, Zabbix monitoring and backups: upcoming."
+      },
+      "status": "in-progress",
+      "image": {
+        "src": "/projects/topologie-nexora.png",
+        "alt": "Nexora Infra"
+      }
+    },
+    {
+      "id": "linux-manager",
+      "name": "linux-manager",
+      "url": "https://github.com/hdmanoach/linux-manager",
+      "private": false,
+      "domain": "sysadmin",
+      "tags": [
+        "Linux",
+        "Flask",
+        "Audit"
+      ],
+      "summary": {
+        "fr": "Interface Flask pour gérer des utilisateurs et groupes Linux, avec authentification et journal d'audit.",
+        "en": "Flask interface to manage Linux users and groups, with authentication and audit logging."
+      },
+      "image": {
+        "src": "/projects/linux-manager.png",
+        "alt": "Linux Manager"
+      }
+    },
+    {
+      "id": "windows-server-cybersecurity-lab",
+      "name": "windows-server-cybersecurity-lab",
+      "url": "https://github.com/hdmanoach/windows-server-cybersecurity-lab",
+      "private": false,
+      "domain": "sysadmin",
+      "tags": [
+        "acl",
+        "active-directory",
+        "admin-system",
+        "cybersecurity",
+        "dhcp-server"
+      ],
+      "summary": {
+        "fr": "Déploiement d'un laboratoire d'entreprise hybride pour centraliser l'authentification, sécuriser l'accès aux fichiers et superviser la sécurité des systèmes.",
+        "en": "Deployment of a hybrid enterprise lab to centralize authentication, secure file access, and monitor system security."
+      },
+      "image": {
+        "src": "/projects/capture22.png",
+        "alt": "Topologie"
+      }
+    },
+    {
+      "id": "reseau-entreprise-vlan-dhcp",
+      "name": "Reseau-Entreprise-VLAN-DHCP",
+      "url": "https://github.com/hdmanoach/Reseau-Entreprise-VLAN-DHCP",
+      "private": false,
+      "domain": "sysadmin",
+      "tags": [
+        "VLAN",
+        "DHCP",
+        "ACL"
+      ],
+      "summary": {
+        "fr": "Conception et déploiement d'une architecture réseau segmentée pour un nouveau site d'entreprise, garantissant connectivité et sécurité dès l'ouverture.",
+        "en": "Designed and deployed a segmented network architecture for a new enterprise site, ensuring reliable connectivity and security upon opening."
+      },
+      "image": {
+        "src": "/projects/nova.png",
+        "alt": "Architecture"
+      }
+    },
+    {
+      "id": "projet_sysadmin",
+      "name": "Projet_Sysadmin",
+      "url": "https://github.com/hdmanoach/Projet_Sysadmin",
+      "private": false,
+      "domain": "sysadmin",
+      "tags": [
+        "Red Hat",
+        "Linux",
+        "Bash"
+      ],
+      "summary": {
+        "fr": "Projet d'administration Red Hat documenté, avec rapport et fichiers associés.",
+        "en": "Documented Red Hat administration project with report and associated files."
+      },
+      "status": "in-progress",
+      "image": {
+        "src": "/projects/schema.jpeg",
+        "alt": "Projet Red Hat"
+      }
+    },
+    {
+      "id": "linux-system-monitor",
+      "name": "Linux-System-Monitor",
+      "url": "https://github.com/hdmanoach/Linux-System-Monitor",
+      "private": false,
+      "domain": "sysadmin",
+      "tags": [
+        "docker",
+        "flask",
+        "python",
+        "sqlite"
+      ],
+      "summary": {
+        "fr": "Supervisez en temps réel les ressources de vos serveurs Linux grâce à un tableau de bord sécurisé doté d'alertes et d'un historique complet.",
+        "en": "Monitor Linux server resources in real time using a secure dashboard equipped with automated alerts and a comprehensive history."
+      }
+    },
+    {
+      "id": "smarttraffic-iot",
+      "name": "smarttraffic-iot",
+      "url": "https://github.com/hdmanoach/smarttraffic-iot",
+      "private": false,
+      "domain": "devops",
+      "tags": [
+        "containerization",
+        "devops",
+        "docker",
+        "docker-compose",
+        "fastapi"
+      ],
+      "summary": {
+        "fr": "Supervise le trafic routier en temps réel pour assister les opérateurs de secours grâce à des alertes instantanées.",
+        "en": "Monitors road traffic in real time to assist emergency operators through instant, actionable safety alerts."
+      }
+    },
+    {
+      "id": "dockerfile",
+      "name": "dockerfile",
+      "url": "https://github.com/hdmanoach/dockerfile",
+      "private": false,
+      "domain": "devops",
+      "tags": [
+        "Docker",
+        "Flask"
+      ],
+      "summary": {
+        "fr": "Conteneurise avec Docker une application Flask de gestion de rendez-vous.",
+        "en": "Dockerises a Flask appointment management application."
+      }
+    },
+    {
+      "id": "gh-deployment-workflow",
+      "name": "gh-deployment-workflow",
+      "url": "https://github.com/hdmanoach/gh-deployment-workflow",
+      "private": false,
+      "domain": "devops",
+      "tags": [
+        "GitHub Actions",
+        "CI/CD",
+        "Pages"
+      ],
+      "summary": {
+        "fr": "Déploiement automatisé d'un site statique via GitHub Actions sur GitHub Pages.",
+        "en": "Automated deployment of a static site with GitHub Actions to GitHub Pages."
+      },
+      "buttons": {
+        "demo": true
+      },
+      "demo": "https://hdmanoach.github.io/gh-deployment-workflow/",
+      "image": {
+        "src": "/projects/gh.png",
+        "alt": "Github Action"
+      }
+    },
+    {
+      "id": "certification-aws",
+      "name": "certification-aws",
+      "url": "https://github.com/hdmanoach/certification-aws",
+      "private": false,
+      "domain": "devops",
+      "tags": [
+        "AWS",
+        "Certification",
+        "Cloud"
+      ],
+      "summary": {
+        "fr": "Notes, feuille de route et exemples pour préparer des certifications AWS.",
+        "en": "Notes, roadmap and examples to prepare AWS certifications."
+      }
+    },
+    {
+      "id": "manoach-portfolio",
+      "name": "manoach-portfolio",
+      "url": "https://github.com/hdmanoach/manoach-portfolio",
+      "private": false,
+      "domain": "devops",
+      "tags": [
+        "Next.js",
+        "Pages",
+        "CI/CD"
+      ],
+      "summary": {
+        "fr": "Ce portfolio : projets d'administration systèmes, infrastructure, DevOps et sécurité.",
+        "en": "This portfolio: systems administration, infrastructure, DevOps and security projects."
+      }
+    },
+    {
+      "id": "webaudit",
+      "name": "webaudit",
+      "url": "https://github.com/hdmanoach/webaudit",
+      "private": false,
+      "domain": "cyber",
+      "tags": [
+        "Python",
+        "Audit",
+        "OWASP"
+      ],
+      "summary": {
+        "fr": "Scannez les applications pour identifier les failles web courantes et obtenez des corrections instantanées grâce à un assistant IA.",
+        "en": "Scan web applications for common security flaws and get instant remediation advice powered by an integrated AI assistant."
+      },
+      "image": {
+        "src": "/projects/webaudit.png",
+        "alt": "WebAudit"
+      }
+    },
+    {
+      "id": "security-agent",
+      "name": "security-agent",
+      "url": "https://github.com/hdmanoach/security-agent",
+      "private": false,
+      "domain": "cyber",
+      "tags": [
+        "flask",
+        "owasp",
+        "pandas",
+        "python",
+        "ssh"
+      ],
+      "summary": {
+        "fr": "Agent de laboratoire simulant un SOC pour détecter et corréler les menaces SSH et web via un dashboard dédié.",
+        "en": "Laboratory SOC agent simulating enterprise threat detection and correlation for SSH and web incidents via a dedicated dashboard."
+      },
+      "status": "in-progress"
+    },
+    {
+      "id": "firewall-formation-lab",
+      "name": "firewall-formation-lab",
+      "url": "https://github.com/hdmanoach/firewall-formation-lab",
+      "private": false,
+      "domain": "cyber",
+      "tags": [
+        "cybersecurity",
+        "firewall",
+        "fortigate",
+        "homelab",
+        "network-security"
+      ],
+      "summary": {
+        "fr": "Déploiement d'un laboratoire virtuel pour maîtriser la segmentation et le filtrage réseau, offrant une documentation détaillée des bonnes pratiques de sécurité.",
+        "en": "Deployment of a virtual laboratory to master network segmentation and filtering, providing detailed documentation of security best practices."
+      },
+      "image": {
+        "src": "/projects/reseau.png",
+        "alt": "Topologie"
+      }
+    },
+    {
+      "id": "gestion-etudiant",
+      "name": "gestion-etudiant",
+      "url": "https://github.com/hdmanoach/gestion-etudiant",
+      "private": false,
+      "domain": "cyber",
+      "tags": [
+        "2FA",
+        "Auth",
+        "OWASP"
+      ],
+      "summary": {
+        "fr": "Application de gestion d'étudiants avec 2FA, rôles et protections contre des vulnérabilités web.",
+        "en": "Student management application with 2FA, roles and protections against web vulnerabilities."
+      }
+    },
+    {
+      "id": "script-python-cybersecurit-",
+      "name": "script-python-cybersecurit-",
+      "url": "https://github.com/hdmanoach/script-python-cybersecurit-",
+      "private": true,
+      "domain": "cyber",
+      "tags": [
+        "Logs",
+        "Detection",
+        "Python"
+      ],
+      "summary": {
+        "fr": "Analyse de logs, détection d'intrusions, alertes et visualisation.",
+        "en": "Log analysis, intrusion detection, alerting and visualisation."
+      }
+    },
+    {
       "id": "churn-prediction-ai",
       "name": "Churn-Prediction-AI",
       "url": "https://github.com/hdmanoach/Churn-Prediction-AI",
@@ -55,15 +360,21 @@
       "private": false,
       "domain": "data-ia",
       "tags": [
-        "Python",
-        "TMDB",
-        "Gemini"
+        "ai",
+        "fastapi",
+        "gemini-api",
+        "movie-recommendation-app",
+        "nextjs"
       ],
       "summary": {
-        "fr": "Recommande des films ou séries à partir de préférences et de données TMDB, avec Gemini.",
-        "en": "Recommends movies or series from preferences and TMDB data, powered by Gemini."
+        "fr": "Croisez vos œuvres favorites pour recevoir des suggestions personnalisées basées sur des données réelles et enrichies par IA.",
+        "en": "Combine your favorite titles to receive personalized recommendations driven by real-world data and enhanced by AI."
       },
-      "demo": "https://generateur-films.vercel.app/"
+      "demo": "https://generateur-films.vercel.app/",
+      "image": {
+        "src": "/projects/movies.png",
+        "alt": "Generateur de Film"
+      }
     },
     {
       "id": "web-scraper-to-get-news-article-content",
@@ -79,22 +390,10 @@
       "summary": {
         "fr": "Récupère automatiquement les informations et le contenu d'articles de presse.",
         "en": "Automatically collects metadata and content from news articles."
-      }
-    },
-    {
-      "id": "coursesum",
-      "name": "CourseSum",
-      "url": "https://github.com/hdmanoach/CourseSum",
-      "private": true,
-      "domain": "data-ia",
-      "tags": [
-        "IA",
-        "NLP",
-        "Python"
-      ],
-      "summary": {
-        "fr": "Projet de résumé de cours automatique.",
-        "en": "Automatic course summarisation project."
+      },
+      "image": {
+        "src": "/projects/clair.png",
+        "alt": "Web Scrapper"
       }
     },
     {
@@ -111,8 +410,12 @@
         "ggplot2"
       ],
       "summary": {
-        "fr": "Analyse de la popularité des langages de programmation et des technologies sur Stack Overflow à partir de données annuelles. Ce projet utilise R, dplyr, readr et ggplot2 pour étudier l’évolution du langage R et comparer les tags les plus populaires entre 2008 et 2020.",
-        "en": "Analyse de la popularité des langages de programmation et des technologies sur Stack Overflow à partir de données annuelles. Ce projet utilise R, dplyr, readr et ggplot2 pour étudier l’évolution du langage R et comparer les tags les plus populaires entre 2008 et 2020."
+        "fr": "Étude comparative de l'évolution des technologies sur Stack Overflow, offrant des visualisations claires de la popularité du langage R entre 2008 et 2020.",
+        "en": "Comparative analysis of technology trends on Stack Overflow, providing clear visual insights into the popularity of the R language from 2008 to 2020."
+      },
+      "image": {
+        "src": "/projects/graphe.png",
+        "alt": "Analyse avec R"
       }
     },
     {
@@ -129,275 +432,37 @@
         "exploratory-data-analysis"
       ],
       "summary": {
-        "fr": "Exploration et visualisation des données historiques des lauréats du prix Nobel avec R, Jupyter Notebook et ggplot2.",
-        "en": "Exploration et visualisation des données historiques des lauréats du prix Nobel avec R, Jupyter Notebook et ggplot2."
+        "fr": "Ce carnet d'analyse explore plus d'un siècle de données historiques pour révéler l'évolution démographique et géographique des lauréats.",
+        "en": "This analytical notebook explores over a century of historical data to reveal the demographic and geographic evolution of laureates."
+      },
+      "image": {
+        "src": "/projects/nozel.png",
+        "alt": "Visualisation du Prix Nobel"
       }
     },
     {
-      "id": "nexora-systems",
-      "name": "nexora-systems",
-      "url": "https://github.com/hdmanoach/nexora-systems",
+      "id": "agrobot-deploy",
+      "name": "agrobot-deploy",
+      "url": "https://github.com/hdmanoach/agrobot-deploy",
       "private": false,
-      "domain": "sysadmin",
+      "domain": "data-ia",
       "tags": [
-        "Debian",
-        "Samba AD",
-        "Zabbix"
+        "agriculture",
+        "agritech",
+        "benin",
+        "demo",
+        "fastapi"
       ],
       "summary": {
-        "fr": "Infrastructure d'entreprise sous Debian avec services réseau, Samba AD, stockage, supervision Zabbix et sauvegardes.",
-        "en": "Enterprise infrastructure on Debian with network services, Samba AD, storage, Zabbix monitoring and backups."
-      }
-    },
-    {
-      "id": "linux-manager",
-      "name": "linux-manager",
-      "url": "https://github.com/hdmanoach/linux-manager",
-      "private": false,
-      "domain": "sysadmin",
-      "tags": [
-        "Linux",
-        "Flask",
-        "Audit"
-      ],
-      "summary": {
-        "fr": "Interface Flask pour gérer des utilisateurs et groupes Linux, avec authentification et journal d'audit.",
-        "en": "Flask interface to manage Linux users and groups, with authentication and audit logging."
-      }
-    },
-    {
-      "id": "windows-server-cybersecurity-lab",
-      "name": "windows-server-cybersecurity-lab",
-      "url": "https://github.com/hdmanoach/windows-server-cybersecurity-lab",
-      "private": false,
-      "domain": "sysadmin",
-      "tags": [
-        "Windows Server",
-        "AD",
-        "Wazuh"
-      ],
-      "summary": {
-        "fr": "Environnement hybride Windows/Linux avec Active Directory, DNS, DHCP, GPO et Wazuh.",
-        "en": "Hybrid Windows/Linux environment with Active Directory, DNS, DHCP, GPO and Wazuh."
-      }
-    },
-    {
-      "id": "rese-multi-sites-ospf-hsrp-blt",
-      "name": "Reseau-Multi-Sites-OSPF-HSRP-BLT",
-      "url": "https://github.com/hdmanoach/Reseau-Multi-Sites-OSPF-HSRP-BLT",
-      "private": false,
-      "domain": "sysadmin",
-      "tags": [
-        "OSPF",
-        "HSRP",
-        "Cisco"
-      ],
-      "summary": {
-        "fr": "Maquette réseau multi-sites avec OSPF, HSRP, VLAN, services DHCP/DNS et contrôles d'accès.",
-        "en": "Multi-site network design with OSPF, HSRP, VLANs, DHCP/DNS services and access control."
-      }
-    },
-    {
-      "id": "reseau-entreprise-vlan-dhcp",
-      "name": "Reseau-Entreprise-VLAN-DHCP",
-      "url": "https://github.com/hdmanoach/Reseau-Entreprise-VLAN-DHCP",
-      "private": false,
-      "domain": "sysadmin",
-      "tags": [
-        "VLAN",
-        "DHCP",
-        "ACL"
-      ],
-      "summary": {
-        "fr": "Infrastructure réseau d'entreprise avec VLAN, routage inter-VLAN, DHCP et ACL.",
-        "en": "Enterprise network infrastructure with VLANs, inter-VLAN routing, DHCP and ACLs."
-      }
-    },
-    {
-      "id": "projet_sysadmin",
-      "name": "Projet_Sysadmin",
-      "url": "https://github.com/hdmanoach/Projet_Sysadmin",
-      "private": false,
-      "domain": "sysadmin",
-      "tags": [
-        "Red Hat",
-        "Linux",
-        "Bash"
-      ],
-      "summary": {
-        "fr": "Projet d'administration Red Hat documenté, avec rapport et fichiers associés.",
-        "en": "Documented Red Hat administration project with report and associated files."
-      }
-    },
-    {
-      "id": "linux-system-monitor",
-      "name": "Linux-System-Monitor",
-      "url": "https://github.com/hdmanoach/Linux-System-Monitor",
-      "private": false,
-      "domain": "sysadmin",
-      "tags": [],
-      "summary": {
-        "fr": "Tableau de bord Flask pour surveiller CPU, RAM, disques, réseau, processus, services systemd et applications d'un serveur Linux. Interface sombre responsive, historique SQLite 24 h, alertes SMTP/Discord, analyse IA optionnelle (Gemini) et authentification sécurisée",
-        "en": "Tableau de bord Flask pour surveiller CPU, RAM, disques, réseau, processus, services systemd et applications d'un serveur Linux. Interface sombre responsive, historique SQLite 24 h, alertes SMTP/Discord, analyse IA optionnelle (Gemini) et authentification sécurisée"
-      }
-    },
-    {
-      "id": "smarttraffic-iot",
-      "name": "smarttraffic-iot",
-      "url": "https://github.com/hdmanoach/smarttraffic-iot",
-      "private": false,
-      "domain": "devops",
-      "tags": [
-        "Docker",
-        "FastAPI",
-        "Next.js"
-      ],
-      "summary": {
-        "fr": "Architecture microservices de supervision routière avec FastAPI, worker Python, dashboard Next.js et Docker.",
-        "en": "Microservices architecture for traffic monitoring with FastAPI, a Python worker, a Next.js dashboard and Docker."
-      }
-    },
-    {
-      "id": "dockerfile",
-      "name": "dockerfile",
-      "url": "https://github.com/hdmanoach/dockerfile",
-      "private": false,
-      "domain": "devops",
-      "tags": [
-        "Docker",
-        "Flask"
-      ],
-      "summary": {
-        "fr": "Conteneurise avec Docker une application Flask de gestion de rendez-vous.",
-        "en": "Dockerises a Flask appointment management application."
-      }
-    },
-    {
-      "id": "gh-deployment-workflow",
-      "name": "gh-deployment-workflow",
-      "url": "https://github.com/hdmanoach/gh-deployment-workflow",
-      "private": false,
-      "domain": "devops",
-      "tags": [
-        "GitHub Actions",
-        "CI/CD",
-        "Pages"
-      ],
-      "summary": {
-        "fr": "Déploiement automatisé d'un site statique via GitHub Actions sur GitHub Pages.",
-        "en": "Automated deployment of a static site with GitHub Actions to GitHub Pages."
-      }
-    },
-    {
-      "id": "certification-aws",
-      "name": "certification-aws",
-      "url": "https://github.com/hdmanoach/certification-aws",
-      "private": false,
-      "domain": "devops",
-      "tags": [
-        "AWS",
-        "Certification",
-        "Cloud"
-      ],
-      "summary": {
-        "fr": "Notes, feuille de route et exemples pour préparer des certifications AWS.",
-        "en": "Notes, roadmap and examples to prepare AWS certifications."
-      }
-    },
-    {
-      "id": "manoach-portfolio",
-      "name": "manoach-portfolio",
-      "url": "https://github.com/hdmanoach/manoach-portfolio",
-      "private": false,
-      "domain": "devops",
-      "tags": [
-        "Next.js",
-        "Pages",
-        "CI/CD"
-      ],
-      "summary": {
-        "fr": "Ce portfolio : projets d'administration systèmes, infrastructure, DevOps et sécurité.",
-        "en": "This portfolio: systems administration, infrastructure, DevOps and security projects."
-      }
-    },
-    {
-      "id": "webaudit",
-      "name": "webaudit",
-      "url": "https://github.com/hdmanoach/webaudit",
-      "private": false,
-      "domain": "cyber",
-      "tags": [
-        "Python",
-        "Audit",
-        "OWASP"
-      ],
-      "summary": {
-        "fr": "Outil Python d'audit web avec modules, tests et documentation.",
-        "en": "Python web auditing tool with modules, tests and documentation."
-      }
-    },
-    {
-      "id": "security-agent",
-      "name": "security-agent",
-      "url": "https://github.com/hdmanoach/security-agent",
-      "private": false,
-      "domain": "cyber",
-      "tags": [
-        "IDS",
-        "Python",
-        "Dashboard"
-      ],
-      "summary": {
-        "fr": "Agent IDS de laboratoire qui analyse des incidents SSH et web et les présente dans un tableau de bord.",
-        "en": "Lab IDS agent that analyses SSH and web incidents and presents them in a dashboard."
-      }
-    },
-    {
-      "id": "firewall-formation-lab",
-      "name": "firewall-formation-lab",
-      "url": "https://github.com/hdmanoach/firewall-formation-lab",
-      "private": false,
-      "domain": "cyber",
-      "tags": [
-        "OPNsense",
-        "FortiGate",
-        "VPN"
-      ],
-      "summary": {
-        "fr": "Laboratoire OPNsense et FortiGate : segmentation, filtrage réseau et VPN.",
-        "en": "OPNsense and FortiGate lab: segmentation, network filtering and VPN."
-      }
-    },
-    {
-      "id": "gestion-etudiant",
-      "name": "gestion-etudiant",
-      "url": "https://github.com/hdmanoach/gestion-etudiant",
-      "private": false,
-      "domain": "cyber",
-      "tags": [
-        "2FA",
-        "Auth",
-        "OWASP"
-      ],
-      "summary": {
-        "fr": "Application de gestion d'étudiants avec 2FA, rôles et protections contre des vulnérabilités web.",
-        "en": "Student management application with 2FA, roles and protections against web vulnerabilities."
-      }
-    },
-    {
-      "id": "script-python-cybersecurit-",
-      "name": "script-python-cybersecurit-",
-      "url": "https://github.com/hdmanoach/script-python-cybersecurit-",
-      "private": true,
-      "domain": "cyber",
-      "tags": [
-        "Logs",
-        "Detection",
-        "Python"
-      ],
-      "summary": {
-        "fr": "Analyse de logs, détection d'intrusions, alertes et visualisation.",
-        "en": "Log analysis, intrusion detection, alerting and visualisation."
+        "fr": "Assistant WhatsApp multilingue fournissant aux producteurs béninois des prix de marché vérifiés et géolocalisés en texte et en voix.",
+        "en": "Multilingual WhatsApp assistant providing verified and localized market prices to Beninese farmers via text and voice."
+      },
+      "buttons": {
+        "demo": false
+      },
+      "image": {
+        "src": "/projects/agrobot.png",
+        "alt": "AgroBot"
       }
     },
     {
@@ -407,15 +472,20 @@
       "private": false,
       "domain": "webdev",
       "tags": [
-        "FastAPI",
-        "REST",
-        "Python"
+        "api-rest",
+        "ci-cd",
+        "conteneurisation",
+        "cronjob",
+        "devops"
       ],
       "summary": {
-        "fr": "API REST FastAPI pour gérer des recettes.",
-        "en": "REST API built with FastAPI to manage recipes."
+        "fr": "Cette application permet aux utilisateurs de gérer leurs recettes via une interface sécurisée avec authentification et journalisation.",
+        "en": "This application allows users to manage recipes securely through an authenticated interface with request logging."
       },
-      "demo": "https://recette-api-l2r6.onrender.com/docs"
+      "demo": "https://recette-api-l2r6.onrender.com/docs",
+      "secondaryDomains": [
+        "devops"
+      ]
     },
     {
       "id": "recette-frontend",
@@ -432,7 +502,11 @@
         "fr": "Interface Next.js et TypeScript pour l'API de recettes.",
         "en": "Next.js and TypeScript interface for the recipe API."
       },
-      "demo": "https://recette-frontend-five.vercel.app/"
+      "demo": "https://recette-frontend-five.vercel.app/",
+      "image": {
+        "src": "/projects/recette.png",
+        "alt": "Recette "
+      }
     },
     {
       "id": "gestion_client",
@@ -448,6 +522,10 @@
       "summary": {
         "fr": "Application Flask de gestion de clients avec opérations CRUD, recherche et pagination.",
         "en": "Flask client management application with CRUD operations, search and pagination."
+      },
+      "image": {
+        "src": "/projects/projetacademique.png",
+        "alt": "Projet Academique"
       }
     },
     {
@@ -481,7 +559,11 @@
         "fr": "Application éducative pour organiser la préparation et la gestion des examens.",
         "en": "Educational application to organise exam preparation and management."
       },
-      "demo": "https://examenbenin.vercel.app/"
+      "demo": "https://examenbenin.vercel.app/",
+      "image": {
+        "src": "/projects/examen.png",
+        "alt": "ExamenBenin"
+      }
     },
     {
       "id": "convertisseur-devises",
@@ -490,15 +572,19 @@
       "private": false,
       "domain": "webdev",
       "tags": [
-        "API",
-        "Finance",
-        "Web"
+        "exchange-rates",
+        "nextjs",
+        "xof-fcfa"
       ],
       "summary": {
-        "fr": "Convertisseur de devises en temps réel qui estime aussi les frais de transaction.",
-        "en": "Real-time currency converter that also estimates transaction fees."
+        "fr": "Calculez le coût réel de vos transferts internationaux en comparant les frais cachés et les profils de paiement pour faire des économies.",
+        "en": "Calculate the true cost of international money transfers by comparing hidden fees and payment profiles to save money."
       },
-      "demo": "https://convertisseur-devises-six.vercel.app/"
+      "demo": "https://convertisseur-devises-six.vercel.app/",
+      "image": {
+        "src": "/projects/convert.png",
+        "alt": "Convertisseur"
+      }
     },
     {
       "id": "generateur-citations",
@@ -531,6 +617,41 @@
         "en": "Reading application with a TypeScript/Vite web interface."
       },
       "demo": "https://echo-lecture.vercel.app/"
+    },
+    {
+      "id": "github-activity",
+      "name": "github-activity",
+      "url": "https://github.com/hdmanoach/github-activity",
+      "private": false,
+      "domain": "webdev",
+      "tags": [
+        "cli",
+        "docker",
+        "fastapi",
+        "github-actions",
+        "github-api"
+      ],
+      "summary": {
+        "fr": "CLI et interface web (FastAPI) pour afficher l'activité récente d'un utilisateur GitHub - Python, tests, CI et Docker",
+        "en": "CLI et interface web (FastAPI) pour afficher l'activité récente d'un utilisateur GitHub - Python, tests, CI et Docker"
+      },
+      "buttons": {
+        "demo": true
+      },
+      "demo": "https://github-activity-n5wk.onrender.com",
+      "image": {
+        "src": "/projects/github-activity.png",
+        "alt": "Github Activity"
+      }
     }
-  ]
+  ],
+  "settings": {
+    "domainOrder": [
+      "sysadmin",
+      "devops",
+      "cyber",
+      "data-ia",
+      "webdev"
+    ]
+  }
 }

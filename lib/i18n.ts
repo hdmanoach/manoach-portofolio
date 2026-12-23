@@ -27,12 +27,20 @@ interface Strings {
   projectsCount: (n: number) => string;
   statusPublic: string;
   statusPrivate: string;
+  statusInProgress: string;
   viewGithub: string;
   viewDemo: string;
   requestAccess: string;
+  contactCta: string;
+  contactTitle: string;
+  contactSubject: string;
+  contactClose: string;
   prev: string;
   next: string;
   emptyDomain: string;
+  inPreparation: string;
+  showAll: (n: number) => string;
+  showLess: string;
   footerNote: string;
   footerContact: string;
   backToTop: string;
@@ -73,12 +81,20 @@ const fr: Strings = {
   projectsCount: (n) => `${n} projet${n > 1 ? "s" : ""}`,
   statusPublic: "Public",
   statusPrivate: "Privé",
+  statusInProgress: "En cours",
   viewGithub: "Voir sur GitHub ↗",
   viewDemo: "Voir le site ↗",
   requestAccess: "Demander l'accès",
+  contactCta: "Me contacter",
+  contactTitle: "Prendre contact",
+  contactSubject: "Prise de contact depuis le portfolio",
+  contactClose: "Fermer",
   prev: "Projet précédent",
   next: "Projet suivant",
   emptyDomain: "Aucun dépôt publié dans ce domaine pour l'instant.",
+  inPreparation: "En préparation",
+  showAll: (n) => `Voir tout (${n})`,
+  showLess: "Voir moins",
   footerNote: "Classé et conservé à Cotonou, Bénin",
   footerContact: "Contact",
   backToTop: "Retour en haut",
@@ -119,12 +135,20 @@ const en: Strings = {
   projectsCount: (n) => `${n} project${n > 1 ? "s" : ""}`,
   statusPublic: "Public",
   statusPrivate: "Private",
+  statusInProgress: "In progress",
   viewGithub: "View on GitHub ↗",
   viewDemo: "View live ↗",
   requestAccess: "Request access",
+  contactCta: "Contact me",
+  contactTitle: "Get in touch",
+  contactSubject: "Contact from the portfolio",
+  contactClose: "Close",
   prev: "Previous project",
   next: "Next project",
   emptyDomain: "No repository published in this domain yet.",
+  inPreparation: "In preparation",
+  showAll: (n) => `Show all (${n})`,
+  showLess: "Show less",
   footerNote: "Filed and kept in Cotonou, Benin",
   footerContact: "Contact",
   backToTop: "Back to top",

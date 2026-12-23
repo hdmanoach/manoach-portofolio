@@ -2,10 +2,18 @@
 
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/lib/language";
-import type { DomainMeta, Project } from "@/lib/types";
+import type { DomainMeta, Project, ProjectsDisplay } from "@/lib/types";
 import { ProjectCard } from "./ProjectCard";
 
-export function DomainPanel({ domain, projects }: { domain: DomainMeta; projects: Project[] }) {
+export function DomainPanel({
+  domain,
+  projects,
+  display = "carousel"
+}: {
+  domain: DomainMeta;
+  projects: Project[];
+  display?: ProjectsDisplay;
+}) {
   const { lang, t } = useLanguage();
   const count = projects.length;
   const [index, setIndex] = useState(0);
@@ -13,7 +21,7 @@ export function DomainPanel({ domain, projects }: { domain: DomainMeta; projects
   const current = count === 0 ? 0 : Math.min(index, count - 1);
 
   useEffect(() => {
-    if (!autoplay || count < 2) return;
+    if (display !== "carousel" || !autoplay || count < 2) return;
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let timer: number | undefined;
@@ -37,7 +45,7 @@ export function DomainPanel({ domain, projects }: { domain: DomainMeta; projects
       reducedMotion.removeEventListener("change", syncTimer);
       if (timer !== undefined) window.clearInterval(timer);
     };
-  }, [autoplay, count]);
+  }, [autoplay, count, display]);
 
   const go = (next: number) => {
     if (count === 0) return;
@@ -70,6 +78,12 @@ export function DomainPanel({ domain, projects }: { domain: DomainMeta; projects
               </div>
             </div>
           </div>
+        </div>
+      ) : display === "grid" ? (
+        <div className="projects-grid">
+          {projects.map((project, i) => (
+            <ProjectCard key={project.id} project={project} index={i} total={count} />
+          ))}
         </div>
       ) : (
         <div className="carousel">

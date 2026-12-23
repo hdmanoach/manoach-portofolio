@@ -39,6 +39,8 @@ const KEYWORDS = {
 
 const rl = readline.createInterface({ input, output });
 
+let siteSettings = null;
+
 async function ask(question, defaultValue = "") {
   const suffix = defaultValue ? ` [${defaultValue}]` : "";
   const answer = (await rl.question(`${question}${suffix}: `)).trim();
@@ -91,7 +93,10 @@ function sortProjects(list) {
 }
 
 async function save(projects) {
-  const payload = { projects: sortProjects(projects) };
+  const payload = {
+    projects: sortProjects(projects),
+    ...(siteSettings ? { settings: siteSettings } : {})
+  };
   await writeFile(FILE, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
 }
 
@@ -149,9 +154,21 @@ async function pushProjects(projects) {
   if (!fileRes.ok) {
     throw new Error(`Lecture de data/projects.json impossible (${fileRes.status})`);
   }
-  const sha = (await fileRes.json()).sha;
+  const remote = await fileRes.json();
+  const sha = remote.sha;
+  let remoteSettings = siteSettings;
+  try {
+    const remoteData = JSON.parse(Buffer.from(remote.content, "base64").toString("utf8"));
+    remoteSettings = remoteData.settings ?? siteSettings;
+  } catch {
+    /* garde les réglages locaux */
+  }
   const content = Buffer.from(
-    `${JSON.stringify({ projects: sortProjects(projects) }, null, 2)}\n`,
+    `${JSON.stringify(
+      { projects: sortProjects(projects), ...(remoteSettings ? { settings: remoteSettings } : {}) },
+      null,
+      2
+    )}\n`,
     "utf8"
   ).toString("base64");
   const putRes = await fetch(
@@ -230,7 +247,9 @@ async function main() {
   }
 
   const repos = await fetchRepos();
-  const { projects } = JSON.parse(await readFile(FILE, "utf8"));
+  const data = JSON.parse(await readFile(FILE, "utf8"));
+  const { projects } = data;
+  siteSettings = data.settings ?? null;
 
   console.log(`${repos.length} dépôts récupérés sur GitHub, ${projects.length} déjà publiés.\n`);
 
