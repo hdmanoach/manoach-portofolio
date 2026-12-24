@@ -7,11 +7,11 @@
       "private": false,
       "domain": "sysadmin",
       "tags": [
-        "Debian",
-        "Bind9",
-        "Kea",
-        "Nginx",
-        "GLPI"
+        "active-directory",
+        "debian",
+        "dns-bind",
+        "homelab",
+        "infrastructure"
       ],
       "summary": {
         "fr": "Infrastructure d'entreprise sous Debian 13 (phases 0 à 3 terminées) : DNS Bind9, DHCP Kea, routage/NAT, Nginx, GLPI, autorité de certification interne et HTTPS. Samba AD, supervision Zabbix et sauvegardes : à venir.",
@@ -485,7 +485,12 @@
       "demo": "https://recette-api-l2r6.onrender.com/docs",
       "secondaryDomains": [
         "devops"
-      ]
+      ],
+      "image": {
+        "src": "/projects/recette-api.png",
+        "alt": "Recette Api"
+      },
+      "featured": true
     },
     {
       "id": "recette-frontend",
